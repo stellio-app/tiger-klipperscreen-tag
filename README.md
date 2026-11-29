@@ -16,6 +16,20 @@ An add-on and a theme for **KlipperScreen** that show TigerTag spools:
 
 No KlipperScreen file is changed: its updates keep everything.
 
+## Screenshots
+
+**Start-up animation**
+
+<img src="docs/splash.gif" alt="Start-up animation" width="720">
+
+**Home screen: the spool in the top bar**
+
+<img src="docs/home.png" alt="Home screen: the spool in the top bar" width="720">
+
+**Pop-up when a spool is scanned**
+
+<img src="docs/popup.png" alt="Pop-up when a spool is scanned" width="720">
+
 ## Install
 
 On the machine that runs KlipperScreen (the printer, or a separate screen such as a
@@ -94,6 +108,10 @@ KlipperScreen 0.4.8 or later (add-on support).
 | `too old for add-ons` | Update KlipperScreen (0.4.8 or later), then run the line again |
 | Theme without animation or background | Run the line again: it sets every `KlipperScreen.conf` |
 | No spool in the top bar | Install tigertag-klipper on the printer, then `FIRMWARE_RESTART` |
+
+## License
+
+AGPL-3.0, like KlipperScreen: see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
 
 "TigerTag" and the tiger head belong to the TigerTag Project; they are used here only
 to name it.

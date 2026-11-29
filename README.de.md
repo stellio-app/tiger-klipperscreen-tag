@@ -17,6 +17,20 @@ Ein Add-on und ein Theme für **KlipperScreen**, die TigerTag-Spulen anzeigen:
 
 Keine Datei von KlipperScreen wird verändert: Seine Updates behalten alles bei.
 
+## Screenshots
+
+**Startanimation**
+
+<img src="docs/splash.gif" alt="Startanimation" width="720">
+
+**Startbildschirm: die Spule in der oberen Leiste**
+
+<img src="docs/home.png" alt="Startbildschirm: die Spule in der oberen Leiste" width="720">
+
+**Pop-up beim Scannen einer Spule**
+
+<img src="docs/popup.png" alt="Pop-up beim Scannen einer Spule" width="720">
+
 ## Installation
 
 Auf dem Gerät, auf dem KlipperScreen läuft (der Drucker oder ein separater Bildschirm wie
@@ -97,6 +111,10 @@ KlipperScreen 0.4.8 oder neuer (Unterstützung für Add-ons).
 | `too old for add-ons` | Aktualisiere KlipperScreen (0.4.8 oder neuer), dann die Zeile erneut ausführen |
 | Theme ohne Animation oder Hintergrund | Führe die Zeile erneut aus: Sie stellt jede `KlipperScreen.conf` ein |
 | Keine Spule in der oberen Leiste | Installiere tigertag-klipper auf dem Drucker, dann `FIRMWARE_RESTART` |
+
+## Lizenz
+
+AGPL-3.0, wie KlipperScreen: siehe [LICENSE](LICENSE) und [NOTICE.md](NOTICE.md).
 
 „TigerTag" und der Tigerkopf gehören dem TigerTag Project; sie werden hier nur verwendet,
 um es zu benennen.

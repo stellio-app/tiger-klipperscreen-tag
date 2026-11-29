@@ -17,6 +17,20 @@ Un add-on et un thème pour **KlipperScreen** qui affichent les bobines TigerTag
 
 Rien n'est modifié dans les fichiers de KlipperScreen : ses mises à jour gardent tout.
 
+## Captures
+
+**Animation au démarrage**
+
+<img src="docs/splash.gif" alt="Animation au démarrage" width="720">
+
+**Accueil : la bobine dans la barre du haut**
+
+<img src="docs/home.png" alt="Accueil : la bobine dans la barre du haut" width="720">
+
+**Popup au scan d'une bobine**
+
+<img src="docs/popup.png" alt="Popup au scan d'une bobine" width="720">
+
 ## Installation
 
 Sur la machine où tourne KlipperScreen (l'imprimante, ou un écran à part comme un
@@ -97,6 +111,10 @@ KlipperScreen 0.4.8 ou plus récent (gestion des add-ons).
 | `too old for add-ons` | Mets KlipperScreen à jour (0.4.8 ou plus), puis relance la ligne |
 | Thème sans animation ni fond | Relance la ligne : elle règle tous les `KlipperScreen.conf` |
 | Pas de bobine en haut | Installe tigertag-klipper sur l'imprimante, puis `FIRMWARE_RESTART` |
+
+## Licence
+
+AGPL-3.0, comme KlipperScreen : voir [LICENSE](LICENSE) et [NOTICE.md](NOTICE.md).
 
 « TigerTag » et la tête de tigre appartiennent au TigerTag Project ; ils servent ici
 seulement à le nommer.
